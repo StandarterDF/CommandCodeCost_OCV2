@@ -1,0 +1,15 @@
+# Тестовые артефакты
+tmp/*
+!tmp/test-usage.mjs
+!tmp/test-api.mjs
+!tmp/test-key.mjs
+
+# Node
+node_modules/
+
+# Локальные файлы
+*.log
+*.bak
+
+# Редактор
+.vscode/

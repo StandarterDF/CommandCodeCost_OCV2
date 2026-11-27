@@ -1,0 +1,12 @@
+{
+  "name": "opencode-commandcode-cost",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./tui": "./tui.tsx",
+    "./rpc": "./rpc.js"
+  }
+}
